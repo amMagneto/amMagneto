@@ -1,4 +1,4 @@
-Hi there!
+Hi there! 🎄
 
 I'm Asim, a software engineer based in Mumbai, India.
 
